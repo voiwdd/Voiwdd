@@ -1,5 +1,7 @@
 
-![alt text](puzzle-cube-turns-dark.gif)
+<p align="center">
+  <img src="puzzle-cube-turns-dark.gif" width="300" alt="Voiwd Demo" />
+</p>
 
 <p align="center">
   <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Unity-Dark.svg" width="60" alt="Unity" />
